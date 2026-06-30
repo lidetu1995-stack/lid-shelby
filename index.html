@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Special Date Question</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Quicksand:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <button id="musicToggle" class="music-toggle" type="button">🎵 Music: On</button>
+    <div class="background-glow"></div>
+    <main class="container">
+      <section class="card active" data-step="1">
+        <p class="eyebrow">A little surprise</p>
+        <h1>Hey, beth☺️</h1>
+        <p class="message">
+          I have something special to ask you...<br />
+          Are you ready? ❤️
+        </p>
+        <button class="primary-btn" data-next="2">Start</button>
+      </section>
+
+      <section class="card" data-step="2">
+        <h2>Will you be my girlfriend? ❤️🌹</h2>
+        <div class="answer-row">
+          <button class="primary-btn yes-btn" data-next="3">Yes 💖</button>
+          <button class="secondary-btn no-btn" id="noButton">No</button>
+        </div>
+      </section>
+
+      <section class="card" data-step="3">
+        <h2>I knew you'd say yes! Beth ❤️</h2>
+        <p class="message">
+          You just made me the happiest guy alive.
+        </p>
+        <button class="primary-btn" data-next="4">Let's plan our first date 💕</button>
+      </section>
+
+      <section class="card" data-step="4">
+        <p class="eyebrow">Choose the day</p>
+        <h2>When are you free?</h2>
+        <label for="dateInput">Choose a date</label>
+        <input type="date" id="dateInput" required />
+        <button class="primary-btn" data-next="5">Next →</button>
+      </section>
+
+      <section class="card" data-step="5">
+        <p class="eyebrow">Choose the time</p>
+        <h2>What time feels best?</h2>
+        <div class="options-grid" id="timeOptions">
+          <button class="option-card" data-value="Morning 🌞">Morning 🌞</button>
+          <button class="option-card" data-value="Afternoon ☀️">Afternoon ☀️</button>
+          <button class="option-card" data-value="Evening 🌇">Evening 🌇</button>
+          <button class="option-card" data-value="Night 🌙">Night 🌙</button>
+        </div>
+        <button class="primary-btn" data-next="6">Next →</button>
+      </section>
+
+      <section class="card" data-step="6">
+        <p class="eyebrow">Pick the date idea</p>
+        <h2>What sounds perfect?</h2>
+        <div class="options-grid" id="placeOptions">
+          <button class="option-card" data-value="🎬 Cinema Date">🎬 Cinema Date</button>
+          <button class="option-card" data-value="🍽️ Dinner Date">🍽️ Dinner Date</button>
+          <button class="option-card" data-value="☕ Coffee Date">☕ Coffee Date</button>
+          <button class="option-card" data-value="🌳 Park Walk">🌳 Park Walk</button>
+          <button class="option-card" data-value="🎳 Bowling / Game Zone">🎳 Bowling / Game Zone</button>
+          <button class="option-card" data-value="🍦 Ice Cream Date">🍦 Ice Cream Date</button>
+          <button class="option-card" data-value="🌅 Sunset Date">🌅 Sunset Date</button>
+          <button class="option-card" data-value="🎨 Art Museum">🎨 Art Museum</button>
+          <button class="option-card" data-value="🏡 Stay-in Movie Night">🏡 Stay-in Movie Night</button>
+          <button class="option-card custom-card" data-value="custom">✨ Other</button>
+        </div>
+        <input type="text" id="customPlace" placeholder="Tell me your dreamy idea..." />
+        <button class="primary-btn" data-next="7">Next →</button>
+      </section>
+
+      <section class="card" data-step="7">
+        <p class="eyebrow">A note for me</p>
+        <h2>Is there anything you'd like me to know?</h2>
+        <textarea id="noteInput" rows="5" placeholder=" i'm scared &#10;I'm nervous "></textarea>
+        <button class="primary-btn" data-next="8">Finish</button>
+      </section>
+
+      <section class="card final-card" data-step="8">
+        <p class="eyebrow">It's a date!!</p>
+        <h2>Thank you for saying yes. ❤️</h2>
+        <p class="message">
+          
+          can't wait to make beautiful memories with you beth.
+        </p>
+        <div class="summary-box">
+          <p><strong>Date:</strong> <span id="summaryDate">—</span></p>
+          <p><strong>Time:</strong> <span id="summaryTime">—</span></p>
+          <p><strong>Place:</strong> <span id="summaryPlace">—</span></p>
+          <p><strong>Her note:</strong> <span id="summaryNote">—</span></p>
+        </div>
+        <div class="final-actions">
+          <button id="printBtn" class="secondary-btn">Print</button>
+          <button id="copyLinkBtn" class="secondary-btn">Copy Link</button>
+        </div>
+      </section>
+    </main>
+
+    <audio id="bgMusic" loop>
+      <source src="my-song.mp3" type="audio/mpeg" />
+    </audio>
+    <script src="script.js"></script>
+  </body>
+</html>
